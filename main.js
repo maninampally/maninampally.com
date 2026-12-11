@@ -237,8 +237,8 @@ submitBtn.addEventListener('click', async () => {
     tOut.style.color = 'var(--blue)';
     const subject = encodeURIComponent(`Portfolio contact — ${name}`);
     const body = encodeURIComponent(`${msg}\n\n— ${name} (${email})`);
-    tOut.textContent = '> Channel not yet wired. Opening direct email…';
-    window.location.href = `mailto:manikanthnampally94@gmail.com?subject=${subject}&body=${body}`;
+    tOut.textContent = '> Channel not yet wired. Please reach out via LinkedIn.';
+    window.open('https://www.linkedin.com/in/manikanthn/', '_blank');
     return;
   }
 
@@ -275,7 +275,7 @@ submitBtn.addEventListener('click', async () => {
     }
   } catch {
     tOut.style.color = '#fc8181';
-    tOut.textContent += '> Error: transmission failed.\n> Email directly: manikanthnampally94@gmail.com';
+    tOut.textContent += '> Error: transmission failed.\n> Please reach out via LinkedIn.';
     submitBtn.disabled = false;
     submitBtn.textContent = 'RETRY';
   }
